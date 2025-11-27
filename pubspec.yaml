@@ -1,0 +1,6 @@
+# This file is not used in the React version of the application.
+# The project has been reverted to a React Web App.
+name: my_profile_app_legacy
+description: Legacy Flutter configuration.
+publish_to: 'none'
+version: 1.0.0
